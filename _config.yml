@@ -29,6 +29,12 @@ minima:
     - title: GitHub
       icon: github
       url: "https://github.com/fujii"
+    - title: Bluesky
+      icon: bluesky
+      url: "https://bsky.app/profile/fujii0.bsky.social"
+    - title: LinkedIn
+      icon: linkedin
+      url: "https://www.linkedin.com/in/fujii-hironori/"
     - title: X (Twitter)
       icon: x-twitter
       url: "https://x.com/fujii0"
