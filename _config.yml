@@ -14,19 +14,31 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: fujii.github.io
-email: fujii.hironori@gmail.com
+author:
+  name: Fujii Hironori
+  email: fujii.hironori@gmail.com
 description: Fujii Hironori's Random Notes
 permalink: /:categories/:year/:month/:day/:title/
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://fujii.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: fujii0
-github_username:  fujii
 timezone: Asia/Tokyo
+
+minima:
+  skin: auto
+  social_links:
+    - title: GitHub
+      icon: github
+      url: "https://github.com/fujii"
+    - title: X (Twitter)
+      icon: x-twitter
+      url: "https://x.com/fujii0"
 
 # Build settings
 markdown: kramdown
-theme: minima
+remote_theme: "jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c"
 plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
 
