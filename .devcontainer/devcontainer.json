@@ -1,0 +1,8 @@
+{
+  "name": "fujii.github.io",
+  "image": "mcr.microsoft.com/devcontainers/jekyll:3.4-bookworm",
+  "forwardPorts": [4000],
+  "postCreateCommand": "bundle install",
+  "runArgs": ["--userns=keep-id"],
+  "containerUser": "vscode"
+}
