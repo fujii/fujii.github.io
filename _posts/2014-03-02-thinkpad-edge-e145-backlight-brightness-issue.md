@@ -34,7 +34,7 @@ $ lspci | grep Radeon
 00:01.0 VGA compatible controller: Advanced Micro Devices, Inc. [AMD/ATI] Kabini [Radeon HD 8240]
 ~~~
 
-This page <http://www.x.org/wiki/Projects/Drivers/> lists X.Org video drivers.
+This page <https://www.x.org/wiki/Projects/Drivers/> lists X.Org video drivers.
 Radeon has following choices:
 
 * fglrx

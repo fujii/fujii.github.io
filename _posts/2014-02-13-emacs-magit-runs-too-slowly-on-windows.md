@@ -12,8 +12,8 @@ tags: [emacs, magit]
 なにかおかしな設定をしてしまったのかもしれません。
 十分に調査せずに嘘情報を流してしまったようです。お詫びします。
 
-* [NTEmacs で process-file が遅い問題は 24.4 で解決している模様](http://qiita.com/KazuSoap/items/be7fd3bf68ccdf942806)
-* [msysGit+Magitが遅い](http://qiita.com/pronard9627/items/43c4522efb68b3b67d7f)
+* [NTEmacs で process-file が遅い問題は 24.4 で解決している模様](https://qiita.com/KazuSoap/items/be7fd3bf68ccdf942806)
+* [msysGit+Magitが遅い](https://qiita.com/pronard9627/items/43c4522efb68b3b67d7f)
 
 
 
@@ -219,5 +219,5 @@ Cygwin Git を試しても違いはない。
 
 ## 参考
 
-* [emacsのmagitの性能を改善した - さくらんぼのlambda日記](http://lambdasakura.hatenablog.com/entry/2013/03/22/000211)
-* [elisp - Why is (process-file "git") slower than (process-file-shell-command "git") on Emacs for Windows - Stack Overflow](http://stackoverflow.com/q/21753418/2691131)
+* [emacsのmagitの性能を改善した - さくらんぼのlambda日記](https://lambdasakura.hatenablog.com/entry/2013/03/22/000211)
+* [elisp - Why is (process-file "git") slower than (process-file-shell-command "git") on Emacs for Windows - Stack Overflow](https://stackoverflow.com/q/21753418/2691131)

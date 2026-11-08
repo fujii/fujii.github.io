@@ -38,7 +38,7 @@ Remove-Item Alias:wget -Force
 
 スクリプトを書くには
 
-* [PowerShell基礎文法最速マスター - PowerShell Scripting Weblog](http://winscript.jp/powershell/202)
+* [PowerShell基礎文法最速マスター - PowerShell Scripting Weblog](https://winscript.jp/powershell/202)
 * [powershell チートシート - Qiita](https://qiita.com/jca02266/items/a0c71ae90d055ab3893c)
 * [公式リファレンス](https://docs.microsoft.com/en-us/powershell/scripting/overview)
 * [Microsoft.PowerShell.Core の about](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/)

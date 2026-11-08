@@ -31,7 +31,7 @@ tags:
 apt-get intall tidy csstidy でインストールできるコマンドのものも覚えておくと役に立つ。
 
 * [HTML Tidy](https://www.html-tidy.org/)
-* [CSSTidy](http://csstidy.sourceforge.net/)
+* [CSSTidy](https://csstidy.sourceforge.net/)
 
 ## 自動化
 

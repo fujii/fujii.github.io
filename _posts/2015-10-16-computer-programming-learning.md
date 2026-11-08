@@ -31,7 +31,7 @@ Goolge などの IT 企業の発展を受けて、
 Scratch のようなブロックを積み上げるプログラミング環境がいいだろう。
 Scratch なら小学生でも読める本が出版されている。
 
-[![小学生からはじめるわくわくプログラミング](http://images-jp.amazon.com/images/P/4822285154.09.MZZZZZZZ.jpg)](http://www.amazon.co.jp/dp/4822285154)
+[![小学生からはじめるわくわくプログラミング](http://images-jp.amazon.com/images/P/4822285154.09.MZZZZZZZ.jpg)](https://www.amazon.co.jp/dp/4822285154)
 
 ## 小学校高学年
 
@@ -78,7 +78,7 @@ Android アプリを開発したいならば、Java が第１候補だろう。
 (山本和彦 『プログラミング Haskell』 (オーム社))
 </blockquote>
 
-[![プログラミング Haskell](http://images-jp.amazon.com/images/P/4274067815.09.MZZZZZZZ.jpg)](http://www.amazon.co.jp/dp/4274067815)
+[![プログラミング Haskell](http://images-jp.amazon.com/images/P/4274067815.09.MZZZZZZZ.jpg)](https://www.amazon.co.jp/dp/4274067815)
 
 UNIX も勉強しよう。Linux が第１候補だろう。
 マイナーな OS に思うかもしれないが、
@@ -87,7 +87,7 @@ UNIX も勉強しよう。Linux が第１候補だろう。
 UNIX の知識が役に立つからだけではなく、
 UNIX がプログラミング環境として優れているからである。
 
-[![UNIXという考え方](http://images-jp.amazon.com/images/P/4274064069.09.MZZZZZZZ.jpg)](http://www.amazon.co.jp/dp/4274064069)
+[![UNIXという考え方](http://images-jp.amazon.com/images/P/4274064069.09.MZZZZZZZ.jpg)](https://www.amazon.co.jp/dp/4274064069)
 
 
 まだプログラミングに飽きてないなら、

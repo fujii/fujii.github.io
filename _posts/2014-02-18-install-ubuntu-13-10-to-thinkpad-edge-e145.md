@@ -22,7 +22,7 @@ Windows 8 はほとんど使ってないが、もっさりで耐え難いスペ�
 USB メモリにインストール CD を入れた。
 
 起動時に F12 を押しても BIOS の boot menu が出ない。
-[Windows 8のシャットダウン、電源の切り方いろいろ](http://freesoft.tvbok.com/win8/windows8-shutdown.html)
+[Windows 8のシャットダウン、電源の切り方いろいろ](https://freesoft.tvbok.com/win8/windows8-shutdown.html)
 の下の方法で解決しました。
 
 > コントロールパネル  
@@ -36,7 +36,7 @@ USB メモリにインストール CD を入れた。
 インストールは完了したが、
 X server が起動しない。
 
-[しょうちゃんの日記: ThinkPad Edge E145を購入した](http://tsyouji525.blogspot.jp/2013/12/thinkpad-edge-e145.html)
+[しょうちゃんの日記: ThinkPad Edge E145を購入した](https://tsyouji525.blogspot.jp/2013/12/thinkpad-edge-e145.html)
 の情報をもとに fglrx-updates をインストールして再起動したら解決した。
 
 数時間使用しての感想。
@@ -55,7 +55,7 @@ PtrSc が何故か右 Alt と Ctrl の間に配置されている。
 
 **2014-02-23 追記**  
 Insert キーは Fn + I でした。
-[ユーザガイド](http://support.lenovo.com/ja_JP/guides-and-manuals/detail.page?DocID=UM018768)
+[ユーザガイド](https://support.lenovo.com/ja_JP/guides-and-manuals/detail.page?DocID=UM018768)
 には書かれていないが、他のは記載されています。
 
 > Fn + B: Break キーと同じ機能があります。  

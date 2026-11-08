@@ -15,7 +15,7 @@ VcXsrv を試したが、4つの不具合があって常用には厳しかった
 Emacs 起動直後の画面サイズが異常である。
 RandR の問題?
 
-* [WindowsでX-Server越しにEmacsを立ち上げると初期画面がおかしくなる件 - FPGA開発日記](http://msyksphinz.hatenablog.com/entry/2018/07/19/040000)
+* [WindowsでX-Server越しにEmacsを立ち上げると初期画面がおかしくなる件 - FPGA開発日記](https://msyksphinz.hatenablog.com/entry/2018/07/19/040000)
 * [VcXsrv Windows X Server / Bugs / #44 Issues with](https://sourceforge.net/p/vcxsrv/bugs/44/)
 
 Emacs 入力中に突然にキー入力できなくなる。

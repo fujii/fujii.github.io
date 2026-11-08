@@ -6,7 +6,7 @@ category:
 tags: [linux]
 ---
 
-[Ubuntu Popularity Contest](http://popcon.ubuntu.com/) で package の人気投票を行っています。
+[Ubuntu Popularity Contest](https://popcon.ubuntu.com/) で package の人気投票を行っています。
 ここでの vote の意味は atime が 30日以内に更新されていることです。
 
 > ~~~
@@ -108,7 +108,7 @@ evolution のほうが thunderbird よりインストールされているが、
 nano が1位でした。
 Vim と Emacs は時系列で結果を知りたいところです。
 
-[Debian Popularity Contest](http://popcon.debian.org/) も気になったので調査しました。
+[Debian Popularity Contest](https://popcon.debian.org/) も気になったので調査しました。
 もしかすると Ubuntu 上で調査したため apt-list-provides の結果が正しくないかも。
 
 ~~~

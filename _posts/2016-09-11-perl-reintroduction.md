@@ -11,9 +11,9 @@ tags: [perl]
 
 ## ドキュメント
 
-* [perldoc.perl.org](http://perldoc.perl.org/)
-* [perldoc.jp](http://perldoc.jp/)
-* [サンプルコードによる「Perl入門」](http://d.hatena.ne.jp/perlcodesample/)
+* [perldoc.perl.org](https://perldoc.perl.org/)
+* [perldoc.jp](https://perldoc.jp/)
+* [サンプルコードによる「Perl入門」](https://d.hatena.ne.jp/perlcodesample/)
 
 ## list と array
 
@@ -99,7 +99,7 @@ typeglob は連想配列で以下のキーを持ち、それらの値として�
 * IO (ファイルハンドル)
 
 typeglob のなかに GLOB があるのは混乱を招くが
-Advanced Perl Programming の[Figure 20.6: Glob value structure](http://docstore.mik.ua/orelly/perl/advprog/ch20_03.htm#ch20-38386)には GLOB は存在していないので、
+Advanced Perl Programming の[Figure 20.6: Glob value structure](https://docstore.mik.ua/orelly/perl/advprog/ch20_03.htm#ch20-38386)には GLOB は存在していないので、
 内部的には存在しないのだろう。
 
 global symbol において

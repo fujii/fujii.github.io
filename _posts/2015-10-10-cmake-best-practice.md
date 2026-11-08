@@ -173,5 +173,5 @@ set_directory_properties(PROPERTIES FOLDER gfx/hello)
 ## References
 
 * [CMake Documentation](https://cmake.org/documentation/)
-* [CMake - Introduction and best practices](http://www.slideshare.net/DanielPfeifer1/cmake-48475415) by Daniel Pfeifer
+* [CMake - Introduction and best practices](https://www.slideshare.net/DanielPfeifer1/cmake-48475415) by Daniel Pfeifer
 * [Modern CMake](https://archive.fosdem.org/2013/schedule/event/moderncmake/) by Alexander Neundorf and Bill Hoffman

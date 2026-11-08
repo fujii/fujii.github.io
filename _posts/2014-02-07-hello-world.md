@@ -115,7 +115,7 @@ end
 ![プログラミング Haskell](http://images-jp.amazon.com/images/P/4274067815.09.MZZZZZZZ.jpg)
 リンクなし
 
-[![プログラミング Haskell](http://images-jp.amazon.com/images/P/4274067815.09.MZZZZZZZ.jpg)](http://www.amazon.co.jp/dp/4274067815)
+[![プログラミング Haskell](http://images-jp.amazon.com/images/P/4274067815.09.MZZZZZZZ.jpg)](https://www.amazon.co.jp/dp/4274067815)
 リンクあり
 
 <table style="width:194px;"><tr><td align="center" style="height:194px;background:url(https://www.gstatic.com/pwa/s/v/lighthousefe_20150907.00_p0/transparent_album_background.gif) no-repeat left"><a href="https://picasaweb.google.com/108766616282956994806/2010120402?authuser=0&feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-xtv_NUSgRWc/Uyz7dDG88YE/AAAAAAAAKEw/Naf3tzkYrqU/s160-c-Ic42/2010120402.jpg" width="160" height="160" style="margin:1px 0 0 4px;"></a></td></tr><tr><td style="text-align:center;font-family:arial,sans-serif;font-size:11px"><a href="https://picasaweb.google.com/108766616282956994806/2010120402?authuser=0&feat=embedwebsite" style="color:#4D4D4D;font-weight:bold;text-decoration:none;">2010-12-04 表参道ヒルズ ツリー</a></td></tr></table>
@@ -130,5 +130,5 @@ end
 * {{ f }}
 {% endfor %}
 
-[1]: http://jekyllrb.com/
+[1]: https://jekyllrb.com/
 

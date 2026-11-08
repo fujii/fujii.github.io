@@ -13,13 +13,13 @@ But, it's difficult to reproduce the segmentation faults due to the
 low probability and the uncleared reproducibility conditions.
 I'd like to summarize the best practices in this post.
 
-This kind of problem is known as the [Sig11 problem](http://bitwizard.nl/sig11).
+This kind of problem is known as the [Sig11 problem](https://bitwizard.nl/sig11).
 
 This is a different problem with the system reboot problem
-[on DragonFly BSD](http://gitweb.dragonflybsd.org/dragonfly.git/commitdiff/b48dd28447fc8ef62fbc963accd301557fd9ac20)
+[on DragonFly BSD](https://gitweb.dragonflybsd.org/dragonfly.git/commitdiff/b48dd28447fc8ef62fbc963accd301557fd9ac20)
 and [on FreeBSD](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=219399).
 
-Finally, [AMD confirms this issue](http://www.phoronix.com/scan.php?page=news_item&px=Ryzen-Segv-Response).
+Finally, [AMD confirms this issue](https://www.phoronix.com/scan.php?page=news_item&px=Ryzen-Segv-Response).
 
 ## Preparations
 
@@ -118,7 +118,7 @@ Satoru Takeuchi created [a useful script](https://gist.github.com/satoru-takeuch
 ## Postmortem Examination
 
 There is a particular pattern in some of Ryzen's crashes.
-According to [Hideki EIRAKU's investigation](http://www.e-hdk.com/diary/d201706c.html#20-2),
+According to [Hideki EIRAKU's investigation](https://www.e-hdk.com/diary/d201706c.html#20-2),
 Ryzen seems to execute 64 bytes ahead instructions than where RIP register is pointing.
 
 [Here](https://gist.github.com/fujii/a5411f523b0072beae22cda0f3858e58) is my coredump of bash.
@@ -216,7 +216,7 @@ I don't know where this value came from.
 
 Anyway, the hypothesis doesn't seem to match in this case.
 
-After writing above text, he posted [his investigation of my coredump](http://www.e-hdk.com/diary/d201707a.html#03-1).
+After writing above text, he posted [his investigation of my coredump](https://www.e-hdk.com/diary/d201707a.html#03-1).
 He guesses `rip` was slipped to `0x465f10` which is in `run_unwind_frame`.
 
 ~~~

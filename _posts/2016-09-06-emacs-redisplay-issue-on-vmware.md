@@ -18,16 +18,16 @@ Following error messages are output in `/var/log/Xorg.0.log` when this problem o
 
 There are many reports of this problem:
 
-* [Super User: ubuntu - Emacs does not redraw properly inside VirtualBox](http://superuser.com/questions/702494/)
+* [Super User: ubuntu - Emacs does not redraw properly inside VirtualBox](https://superuser.com/questions/702494/)
 * [Oracle VM VirtualBox: #13687 (Emacs redraw issues with >1 Virtualbox CPU)](https://www.virtualbox.org/ticket/13687)
 
 I confirmed it happens even in one CPU configuration.
 
 Vim seems to have the similar problems:
 
-* [Stack Overflow: linux - Gvim redraw issues with Virtual Box and Windows 7 host](http://stackoverflow.com/questions/25018843/)
+* [Stack Overflow: linux - Gvim redraw issues with Virtual Box and Windows 7 host](https://stackoverflow.com/questions/25018843/)
 * [Debian Bug report: #777567 - vim-gtk: Regions of text fail to redraw in gvim](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=777567)
-* [Super User: vim - gvim redraw failure](http://superuser.com/questions/343599/)
+* [Super User: vim - gvim redraw failure](https://superuser.com/questions/343599/)
 
 ## Workarounds
 

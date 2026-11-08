@@ -10,7 +10,7 @@ tags:
 
 1989年(10歳)頃。
 父親が NEC PC-98 を購入。
-多分、[PC-9801UV21](http://www.pc-9800.net/db_98/data/pc-9801uv.htm)だと思う。
+多分、[PC-9801UV21](https://www.pc-9800.net/db_98/data/pc-9801uv.htm)だと思う。
 N88-BASIC の入門書も付属していた。
 プログラミングに傾倒し、マイコンBASICマガジンを愛読していた。
 
@@ -36,7 +36,7 @@ Tech Win の表紙が懐かしい。
 CD-ROM ドライブは後付けしたのだろうか？記憶がない。
 
 * [C Magazine](https://web.archive.org/web/20020327155005/http://www.cmagazine.jp/)
-* [Tech Win](http://retogenofu.hateblo.jp/entry/2017/10/19/TECH_Win_%E3%81%AE%E9%9B%91%E8%AA%8C%E3%81%AE%E4%B8%AD%E3%81%A7_%E3%81%A9%E3%81%AE%E5%8F%B7%E3%81%AB%E4%BE%A1%E5%80%A4%E3%81%8C%E3%81%82%E3%81%A3%E3%81%A6_%E3%83%90%E3%83%83%E3%82%AF%E3%83%8A%E3%83%B3)
+* [Tech Win](https://retogenofu.hateblo.jp/entry/2017/10/19/TECH_Win_%E3%81%AE%E9%9B%91%E8%AA%8C%E3%81%AE%E4%B8%AD%E3%81%A7_%E3%81%A9%E3%81%AE%E5%8F%B7%E3%81%AB%E4%BE%A1%E5%80%A4%E3%81%8C%E3%81%82%E3%81%A3%E3%81%A6_%E3%83%90%E3%83%83%E3%82%AF%E3%83%8A%E3%83%B3)
 * [Inside Windows](https://web.archive.org/web/19990421180119/http://insidewin.zdnet.co.jp/)
 
 1998年4月(18歳)。
@@ -54,7 +54,7 @@ Emacs や GCC も授業で知った。
 * 発行日 １９９７年１２月２５日
 * 2600円, 272 ページ, B5 版正寸, CD-ROM付属
 
-* [書籍「Linux/FreeBSD 日本語環境の構築と活用」のサポートページ](http://www.tomo.gr.jp/kyoto-inet/japanese/)
+* [書籍「Linux/FreeBSD 日本語環境の構築と活用」のサポートページ](https://www.tomo.gr.jp/kyoto-inet/japanese/)
 
 英語版の Slackware をインストールした後に、日本語パッケージ集の PJE をインストールするものだった。
 インストールが面倒だった。

@@ -90,8 +90,8 @@ IME patch は当たっていないので、IME での入力は困難な状態で
 
 * MELPA の設定をし、[mozc](https://melpa.org/#/mozc) をインストール。
 * Google 日本語入力をインストール。
-* [NTEmacs @ ウィキ - emacs-mozc を動かすための設定（mozc_emacs_helper コンパイル編）](http://www49.atwiki.jp/ntemacs/pages/50.html) から mozc_emacs_helper.exe を取得
-* [NTEmacs @ ウィキ - emacs-mozc を動かすための設定（emacs 設定編）](http://www49.atwiki.jp/ntemacs/pages/48.html) から以下の設定を行う
+* [NTEmacs @ ウィキ - emacs-mozc を動かすための設定（mozc_emacs_helper コンパイル編）](https://www49.atwiki.jp/ntemacs/pages/50.html) から mozc_emacs_helper.exe を取得
+* [NTEmacs @ ウィキ - emacs-mozc を動かすための設定（emacs 設定編）](https://www49.atwiki.jp/ntemacs/pages/48.html) から以下の設定を行う
 
 ~~~
 ;; Windows の mozc では、セッション接続直後 directモード になるので hiraganaモード にする
