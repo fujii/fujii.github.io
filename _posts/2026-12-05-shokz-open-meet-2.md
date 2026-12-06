@@ -25,3 +25,29 @@ USB-C の Bluetooth ドングル付きを選択したが、5000円も高いこ�
 試しにPCで YouTube 見ながら、スマホでも YouTube 見たらスマホ側の音が出なかった。
 
 もう少し使ってから感想を追記する。
+
+## Fedora で USB ドングルを使うと起きる問題
+
+Fedora のデスクトップPCに付属の USB ドングル (Loop120) を挿して使ったら、ふたつ問題が起きた。
+ドングルを使わずに Bluetooth で直接接続している laptop では起きない。
+
+### 音が小さい
+
+出力のプロファイルが「Digital Stereo (IEC958)」になっていた。
+このプロファイルでは GNOME の音量がドングル本体の音量 (ALSA の PCM Playback Volume) に反映されず、
+本体の音量が -23dB のままになっていた。
+「Analog Stereo」に切り替えたら直った。
+
+```
+pactl set-card-profile alsa_card.usb-Shokz_Loop120_by_Shokz_<シリアル>-02 output:analog-stereo+input:mono-fallback
+```
+
+### ヘッドフォンの電源を入れると GNOME がシャットダウンしようとする
+
+ドングルの HID レポートディスクリプタで、データ用のレポートに Consumer Control の Power (0x0c0030) が割り当てられている。
+そのため、ヘッドフォンが接続されてドングルがレポートを送ると、カーネルが KEY_POWER と解釈し、GNOME のシャットダウンダイアログが出る。
+
+hwdb で `KEYBOARD_KEY_c0030=reserved` と置き換えてみたが効かなかった。
+同じ usage が大量に並んでいて、最初のひとつしか置き換わらないためだ。
+udev ルールで power-switch タグを外し、libinput quirk で KEY_POWER を無効にすれば止められるはずだが、
+面倒なので GNOME の設定で電源ボタンの動作を「何もしない」にして回避した。
