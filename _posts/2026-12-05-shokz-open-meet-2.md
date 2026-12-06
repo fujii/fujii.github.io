@@ -42,6 +42,12 @@ Fedora のデスクトップPCに付属の USB ドングル (Loop120) を挿し�
 pactl set-card-profile alsa_card.usb-Shokz_Loop120_by_Shokz_<シリアル>-02 output:analog-stereo+input:mono-fallback
 ```
 
+ドングルには S/PDIF がないので、この IEC958 の出力は偽物である。
+alsa-lib は USB オーディオ機器すべてに IEC958 の出力を作り、除外リストに載っている機器だけを例外にしている。
+Loop120 を除外リストに加える PR を出した。
+
+* <https://github.com/alsa-project/alsa-lib/pull/545>
+
 ### ヘッドフォンの電源を入れると GNOME がシャットダウンしようとする
 
 ドングルの HID レポートディスクリプタで、データ用のレポートに Consumer Control の Power (0x0c0030) が割り当てられている。
@@ -51,3 +57,11 @@ hwdb で `KEYBOARD_KEY_c0030=reserved` と置き換えてみたが効かなか�
 同じ usage が大量に並んでいて、最初のひとつしか置き換わらないためだ。
 udev ルールで power-switch タグを外し、libinput quirk で KEY_POWER を無効にすれば止められるはずだが、
 面倒なので GNOME の設定で電源ボタンの動作を「何もしない」にして回避した。
+
+同じ問題は libinput に報告されていたが、libinput の quirk ではなく udev-hid-bpf で HID レポートディスクリプタを直すべきだとして閉じられていた。
+
+* <https://gitlab.freedesktop.org/libinput/libinput/-/issues/1333>
+
+そこで、Power の usage を Unassigned (0) に書き換える HID-BPF プログラムを書いて MR を出した。
+
+* <https://gitlab.freedesktop.org/libevdev/udev-hid-bpf/-/merge_requests/268>
