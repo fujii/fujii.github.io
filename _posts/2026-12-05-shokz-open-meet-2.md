@@ -11,10 +11,10 @@ tags:
 なぜかどこも売ってなかったので、公式ストアで購入した。
 
 * OpenMeet 2 UC USB-C
-* <https://jp.shokz.com/products/openmeet?variant=41769478717488>
+* <https://jp.shokz.com/products/openmeet2-uc>
 * 39,880円(税込) でブラックフライデー割引とかで36,280円。
 
-USB-C の Bluetooth ドングル付きを選択したが、5000円も高いことを考えると失敗だった。
+USB-C のドングル付きを選択したが、5000円も高いことを考えると失敗だった。
 別途 Bluetooth ドングルを買えば十分だった。
 
 公式説明によると
@@ -30,6 +30,7 @@ USB-C の Bluetooth ドングル付きを選択したが、5000円も高いこ�
 
 Fedora のデスクトップPCに付属の USB ドングル (Loop120) を挿して使ったら、ふたつ問題が起きた。
 ドングルを使わずに Bluetooth で直接接続している laptop では起きない。
+5000円もしたのに。
 
 ### 音が小さい
 
@@ -58,10 +59,11 @@ hwdb で `KEYBOARD_KEY_c0030=reserved` と置き換えてみたが効かなか�
 udev ルールで power-switch タグを外し、libinput quirk で KEY_POWER を無効にすれば止められるはずだが、
 面倒なので GNOME の設定で電源ボタンの動作を「何もしない」にして回避した。
 
-同じ問題は libinput に報告されていたが、libinput の quirk ではなく udev-hid-bpf で HID レポートディスクリプタを直すべきだとして閉じられていた。
-
-* <https://gitlab.freedesktop.org/libinput/libinput/-/issues/1333>
-
-そこで、Power の usage を Unassigned (0) に書き換える HID-BPF プログラムを書いて MR を出した。
+Power の usage を Unassigned (0) に書き換える HID-BPF プログラムを書いて MR を出した。
 
 * <https://gitlab.freedesktop.org/libevdev/udev-hid-bpf/-/merge_requests/268>
+
+## Android タブレットのブラウザで動画を再生すると音がガビガビ
+
+Bluetooth で Android 11 の [LAVIE]({% post_url 2022-03-19-lavie-t11-android-tablet %}) に接続して、Google Chrome と Brave で確認した。
+YouTube アプリや Google Chrome でゲームの音などは問題ない。Firefox での動画再生も問題なし。
